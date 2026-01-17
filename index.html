@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InspireMe</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <button id="dark-Mode" class="dark-mode-button">Dark Mode 🌙</button>
+
+    <main class="card" role="main">
+        <div class="container">
+            <div class="header">
+                <h1>🌟 Hope Generator 🌟</h1>
+                <p>Personalized motivation for your journey</p>
+            </div>
+
+            <form id="hope-form" novalidate>
+                <div>
+                    <label for="name">Your Name</label>
+                    <input id="name" type="text" placeholder="e.g., Ali" autocomplete="name" required />
+                </div>
+                <div>
+                    <label for="dob">Date of Birth</label>
+                    <input id="dob" type="date" required />
+                </div>
+                <button type="submit">Get Inspired</button>
+            </form>
+
+            <p class="footnote">We don’t store your data — everything happens on your device.</p>
+
+            <section id="result" class="result" aria-live="polite">
+                <span id="sign-badge" class="badge" aria-hidden="true"></span>
+                <div id="message" class="quote"></div>
+                <div id="subtext" class="sub"></div>
+                <div id="farewell" class="farewell"></div>
+            </section>
+        </div>
+
+        <div class="social-buttons">
+            <a href="https://www.linkedin.com/in/ali-tawassul-aa8460329" class="social-button linkedin"
+                target="_blank">Connect on LinkedIn</a>
+            <a href="https://www.instagram.com/the_atm.visuals_?igsh=YWltY2d4NXdrN2h3" class="social-button instagram"
+                target="_blank">Follow on Instagram</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>InspireMe</p>
+        <p>© 2026 Ali Tawassul</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
