@@ -22,6 +22,8 @@ A client-side web application that generates personalized motivational messages 
 ---
 
 ## Installation / Running Locally
+
+
 1. Clone or download the repository:  
 ```bash
 git clone https://github.com/alimughal119/Inspire-Me.git
