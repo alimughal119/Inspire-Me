@@ -1,7 +1,6 @@
 # Inspire Me – Personalized Hope Generator 🌟
 
-A client-side web application that generates personalized motivational messages based on your name and date of birth. This app calculates the day of the week you were born, shows a motivational quote, and displays a personalized inspirational message.  
-
+Responsive motivational web application featuring custom themes, personalized quotes, zodiac insights, and modern UI design.
 ---
 
 ## Features
